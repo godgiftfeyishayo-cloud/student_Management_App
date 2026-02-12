@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { FaEye, FaEyeSlash } from "react-icons/fa6";
 import { useNavigate } from "react-router";
@@ -17,6 +16,9 @@ import { useNavigate } from "react-router";
 
 export default function Sign_Up_Page() {
   const navigate = useNavigate();
+  const [email] = useState("E");
+  const [password] = useState("P");
+  const [confirmPassword] = useState("CP");
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirmPassword, showSetPassword] = useState(false);
   return (
@@ -28,8 +30,7 @@ export default function Sign_Up_Page() {
         >
           ←
         </button>
-
-        <h1 className="text-center text-2xl font-bold text-white mb-2">WSMA</h1>
+        <h1 className="text-center text-2xl font-bold text-white mb-2">GSMA</h1>
         <h2 className="text-center text-lg font-semibold text-gray-200 mb-6">
           Create your Account
         </h2>
@@ -40,6 +41,8 @@ export default function Sign_Up_Page() {
             </label>
             <div>
               <input
+                // onChange={(e) => setEmail(e.target)}
+                value={email}
                 type="email"
                 placeholder="Email"
                 className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600 bg-white"
@@ -53,6 +56,7 @@ export default function Sign_Up_Page() {
             </label>
             <div className="relative">
               <input
+                value={password}
                 type={showPassword ? "text" : "password"}
                 placeholder="Password"
                 className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600 bg-white"
@@ -73,7 +77,8 @@ export default function Sign_Up_Page() {
             </label>
             <div className="relative">
               <input
-                type="password"
+                value={confirmPassword}
+                type={showConfirmPassword ? "text" : "password"}
                 placeholder="Confirm Password"
                 className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600 bg-white"
               />
@@ -94,19 +99,17 @@ export default function Sign_Up_Page() {
             Sign up
           </button>
         </form>
-
         <p className="text-center text-gray-200 text-sm my-4">
           Or sign up with
         </p>
-
         <div className="flex justify-center gap-4">
-          <button className="w-10 h-10 border border-gray-300 rounded-full flex items-center justify-center text-lg hover:bg-gray-50">
+          <button className="w-10 h-10 border border-gray-300 rounded-full text-white flex items-center justify-center text-lg hover:bg-gray-900">
             G
           </button>
-          <button className="w-10 h-10 border border-gray-300 rounded-full flex items-center justify-center text-lg hover:bg-gray-50">
+          <button className="w-10 h-10 border border-gray-300 rounded-full flex text-white items-center justify-center text-lg hover:bg-gray-900">
             f
           </button>
-          <button className="w-10 h-10 border border-gray-300 rounded-full flex items-center justify-center text-lg hover:bg-gray-50">
+          <button className="w-10 h-10 border border-gray-300 rounded-full flex text-white items-center justify-center text-lg hover:bg-gray-900">
             X
           </button>
         </div>

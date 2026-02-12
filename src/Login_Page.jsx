@@ -8,15 +8,13 @@ export default function Login_Page() {
     <div className="min-h-screen bg-green-600 flex items-center justify-center p-4">
       <div className="bg-green-700 rounded-lg shadow-lg p-8 w-full max-w-md">
         <button
-          // onClick={() => navigate("/")}
+          onClick={() => navigate("/")}
           className="text-2xl text-white mb-6 hover:text-gray-200"
         >
           ←
         </button>
 
-        <h1 className="text-center text-2xl font-bold text-white mb-2">
-          WSMA
-        </h1>
+        <h1 className="text-center text-2xl font-bold text-white mb-2">WSMA</h1>
         <h2 className="text-center text-lg font-semibold text-gray-200 mb-6">
           Login to your Account
         </h2>
@@ -51,7 +49,6 @@ export default function Login_Page() {
             Sign in
           </button>
         </form>
-
         <p className="text-center text-gray-200 text-sm my-4">
           Or sign in with
         </p>

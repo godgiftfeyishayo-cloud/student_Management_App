@@ -1,14 +1,10 @@
-// import { useNavigate } from "react-router";
+import { useNavigate } from "react-router";
 
 export default function Landing_Page() {
-  // const navigate = useNavigate();
-
+  const navigate = useNavigate();
   return (
     <div className="min-h-screen bg-green-900 flex flex-col items-center justify-center">
       <div className="text-center flex flex-col items-center justify-center gap-2">
-        <h1 className="text-4xl font-bold text-white">
-          {/* Welcome to our Student Management App */}
-        </h1>
         <svg
           width="400"
           height="200"
@@ -26,12 +22,20 @@ export default function Landing_Page() {
             y1="60"
             x2="200"
             y2="110"
-            stroke="#4F46E5"
+            stroke="#22C55E"
             stroke-width="3"
           />
         </svg>
-        <h1 className="text-4xl font-bold text-white">WSMA</h1>
-        <p className="text-sm text-gray-200">Learn • Track • Achieve</p>
+        <h1 className="text-4xl font-bold text-white">GSMA</h1>
+        <p className="text-sm text-gray-200">
+          Learn • Track • {" "}
+          <button
+            onClick={() => navigate("login")}
+            className="text-sm text-gray-200 mb-6 hover:text-gray-200"
+          >
+        Achieve
+          </button>
+        </p>
         {/* <div className="flex gap-4 mt-8">
           <button
             // onClick={() => navigate("/login")}
